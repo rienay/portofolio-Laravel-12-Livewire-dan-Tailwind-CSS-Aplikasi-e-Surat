@@ -90,5 +90,8 @@ Membuat Seeder untuk Role dan User
 Membuat Komponen Profile Desa
 ---
 > php artisan make:livewire VillageProfile/Index
-  INFO  Livewire component [C:\laragon8\www\laravel-e-surat\resources\views/components/village-profile/⚡index.
+COMPONENT CREATED  🤙
+
+CLASS: app/Livewire//VillageProfile/Index.php
+VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/village-profile\index.blade.php
 

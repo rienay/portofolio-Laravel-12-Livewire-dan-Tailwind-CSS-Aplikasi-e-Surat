@@ -95,3 +95,11 @@ COMPONENT CREATED  🤙
 CLASS: app/Livewire//VillageProfile/Index.php
 VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/village-profile\index.blade.php
 
+---
+Membuat Komponen Create Profile Desa
+---
+> php artisan make:livewire VillageProfile/Create
+COMPONENT CREATED  🤙
+
+CLASS: app/Livewire//VillageProfile/Create.php
+VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/village-profile\create.blade.php

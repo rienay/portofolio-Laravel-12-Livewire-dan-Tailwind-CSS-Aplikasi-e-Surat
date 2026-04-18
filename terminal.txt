@@ -137,3 +137,12 @@ COMPONENT CREATED  🤙
 
 CLASS: app/Livewire//SuratKeterangan/Create.php
 VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/surat-keterangan\create.blade.php
+
+---
+Membuat Komponen Edit Surat Keterangan
+---
+> php artisan make:livewire SuratKeterangan/Edit
+COMPONENT CREATED  🤙
+
+CLASS: app/Livewire//SuratKeterangan/Edit.php
+VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/surat-keterangan\edit.blade.php

@@ -146,3 +146,10 @@ COMPONENT CREATED  🤙
 
 CLASS: app/Livewire//SuratKeterangan/Edit.php
 VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/surat-keterangan\edit.blade.php
+
+---
+Konfigurasi Cetak PDF Surat Keterangan
+---
+> php artisan make:controller CetakController
+
+   INFO  Controller [C:\laragon8\www\laravel12-e-surat\app\Http\Controllers\CetakController.php] created successfully.

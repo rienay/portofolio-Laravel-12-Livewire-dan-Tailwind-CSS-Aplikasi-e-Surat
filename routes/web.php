@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\CetakController;
 use App\Livewire\Settings\Appearance;
 use App\Livewire\Settings\Password;
 use App\Livewire\Settings\Profile;
@@ -20,6 +21,10 @@ Route::get('village-profile', Index::class)
 Route::get('statement-letters', SuratKeteranganIndex::class)
     ->middleware(['auth', 'verified' ])
     ->name('statement-letters.index');
+
+Route::get('/surat-keterangan/cetak/{uuid}', [CetakController::class, 'cetakKeterangan'])
+    ->name('surat-keterangan.cetak');
+Route::get('/verifikasi-surat/{uuid}', [CetakController::class, 'verifikasi'])->name('verifikasi.surat');
 
 Route::middleware(['auth'])->group(function () {
     Route::redirect('settings', 'settings/profile');

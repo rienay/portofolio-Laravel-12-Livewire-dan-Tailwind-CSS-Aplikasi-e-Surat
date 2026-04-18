@@ -153,3 +153,12 @@ Konfigurasi Cetak PDF Surat Keterangan
 > php artisan make:controller CetakController
 
    INFO  Controller [C:\laragon8\www\laravel12-e-surat\app\Http\Controllers\CetakController.php] created successfully.
+
+---
+Membuat Komponen Surat Pengantar
+---
+> php artisan make:livewire SuratPengantar/Index
+COMPONENT CREATED  🤙
+
+CLASS: app/Livewire//SuratPengantar/Index.php
+VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/surat-pengantar\index.blade.php

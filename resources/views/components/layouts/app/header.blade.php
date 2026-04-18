@@ -29,6 +29,10 @@
                 :current="request()->routeIs('statement-letters.index')" wire:navigate>
                 {{ __('Surat Keterangan') }}
             </flux:navbar.item>
+            <flux:navbar.item icon="notebook-text" :href="route('introduction-letters.index')"
+                :current="request()->routeIs('introduction-letters.index')" wire:navigate>
+                {{ __('Surat Pengantar') }}
+            </flux:navbar.item>
         </flux:navbar>
 
         <flux:spacer />

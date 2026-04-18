@@ -5,6 +5,7 @@ use App\Livewire\Settings\Appearance;
 use App\Livewire\Settings\Password;
 use App\Livewire\Settings\Profile;
 use App\Livewire\SuratKeterangan\Index as SuratKeteranganIndex;
+use App\Livewire\SuratPengantar\Index as SuratPengantarIndex;
 use App\Livewire\VillageProfile\Index;
 use Illuminate\Support\Facades\Route;
 
@@ -21,6 +22,10 @@ Route::get('village-profile', Index::class)
 Route::get('statement-letters', SuratKeteranganIndex::class)
     ->middleware(['auth', 'verified' ])
     ->name('statement-letters.index');
+
+Route::get('introduction-letters', SuratPengantarIndex::class)
+    ->middleware(['auth', 'verified'])
+    ->name('introduction-letters.index');
 
 Route::get('/surat-keterangan/cetak/{uuid}', [CetakController::class, 'cetakKeterangan'])
     ->name('surat-keterangan.cetak');

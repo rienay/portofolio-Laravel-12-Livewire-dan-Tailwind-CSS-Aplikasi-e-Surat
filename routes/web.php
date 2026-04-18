@@ -3,6 +3,7 @@
 use App\Livewire\Settings\Appearance;
 use App\Livewire\Settings\Password;
 use App\Livewire\Settings\Profile;
+use App\Livewire\SuratKeterangan\Index as SuratKeteranganIndex;
 use App\Livewire\VillageProfile\Index;
 use Illuminate\Support\Facades\Route;
 
@@ -15,6 +16,10 @@ Route::view('dashboard', 'dashboard')
 Route::get('village-profile', Index::class)
     ->middleware(['auth', 'verified', 'role:admin'])
     ->name('village-profile.index');
+
+Route::get('statement-letters', SuratKeteranganIndex::class)
+    ->middleware(['auth', 'verified' ])
+    ->name('statement-letters.index');
 
 Route::middleware(['auth'])->group(function () {
     Route::redirect('settings', 'settings/profile');

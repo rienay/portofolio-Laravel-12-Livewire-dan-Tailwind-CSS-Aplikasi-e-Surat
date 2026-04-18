@@ -7,6 +7,7 @@ use App\Livewire\Settings\Password;
 use App\Livewire\Settings\Profile;
 use App\Livewire\SuratKeterangan\Index as SuratKeteranganIndex;
 use App\Livewire\SuratPengantar\Index as SuratPengantarIndex;
+use App\Livewire\Users\Index as UsersIndex;
 use App\Livewire\VillageProfile\Index;
 use Illuminate\Support\Facades\Route;
 
@@ -37,6 +38,10 @@ Route::get('/verifikasi-surat/{uuid}', [CetakController::class, 'verifikasi'])->
 Route::get('export', ExportIndex::class)
     ->middleware(['auth', 'verified', 'role:admin'])
     ->name('export.index');
+
+Route::get('users', UsersIndex::class)
+    ->middleware(['auth', 'verified', 'role:admin'])
+    ->name('users.index');
 
 Route::middleware(['auth'])->group(function () {
     Route::redirect('settings', 'settings/profile');

@@ -21,6 +21,10 @@
                     <flux:navlist.item icon="settings" :href="route('village-profile.index')"
                         :current="request()->routeIs('village-profile.index')" wire:navigate>{{ __('Profile Desa') }}
                     </flux:navlist.item>
+                    <flux:navlist.item icon="download" :href="route('export.index')"
+                        :current="request()->routeIs('export.index')" wire:navigate>
+                        {{ __('Export Data') }}
+                    </flux:navlist.item>
                 @endrole
                 <flux:navlist.item icon="notebook-text" :href="route('statement-letters.index')"
                     :current="request()->routeIs('statement-letters.index')" wire:navigate>{{ __('Surat Keterangan') }}

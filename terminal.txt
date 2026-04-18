@@ -205,3 +205,12 @@ COMPONENT CREATED  🤙
 
 CLASS: app/Livewire//Users/Index.php
 VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/users\index.blade.php
+
+---
+Membuat Komponen Dashboard
+---
+> php artisan make:livewire Dashboard/Index
+COMPONENT CREATED  🤙
+
+CLASS: app/Livewire//Dashboard/Index.php
+VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/dashboard\index.blade.php

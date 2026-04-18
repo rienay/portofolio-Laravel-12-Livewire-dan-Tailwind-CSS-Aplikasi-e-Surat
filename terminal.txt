@@ -112,3 +112,10 @@ COMPONENT CREATED  🤙
 
 CLASS: app/Livewire//VillageProfile/Edit.php
 VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/village-profile\edit.blade.php
+
+---
+Konfigurasi Rute Profile Desa
+---
+> php artisan storage:link
+
+   INFO  The [C:\laragon8\www\laravel12-e-surat\public\storage] link has been connected to [C:\laragon8\www\laravel12-e-surat\storage\app/public].

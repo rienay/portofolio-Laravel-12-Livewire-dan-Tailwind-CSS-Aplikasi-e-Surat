@@ -2,12 +2,12 @@
 
 namespace App\Livewire\VillageProfile;
 
+use Livewire\Component;
 use App\Models\VillageProfile;
 use Flux\Flux;
-use Illuminate\Support\Facades\Storage;
 use Livewire\Attributes\Title;
-use Livewire\Component;
 use Livewire\WithPagination;
+use Illuminate\Support\Facades\Storage;
 
 class Index extends Component
 {

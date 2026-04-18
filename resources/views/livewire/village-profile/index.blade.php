@@ -54,10 +54,10 @@
                         <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700 dark:text-gray-200">
                             {{ $villageProfiles->firstItem() + $index }}
                         </td>
-                        <td class="px-6 py-4 text-sm text-gray-900 dark:text-gray-100">{{ $village->desa }}</td>
-                        <td class="px-6 py-4 text-sm text-gray-700 dark:text-gray-200">{{ $village->kecamatan }}</td>
-                        <td class="px-6 py-4 text-sm text-gray-700 dark:text-gray-200">{{ $village->kabupaten }}</td>
-                        <td class="px-6 py-4 text-sm text-gray-500 dark:text-gray-300">{{ $village->alamat_kantor }}</td>
+                        <td class="px-6 py-4 text-sm text-gray-900 dark:text-gray-100">{{ $village->nama_desa }}</td>
+                        <td class="px-6 py-4 text-sm text-gray-700 dark:text-gray-200">{{ $village->kecamatan_desa }}</td>
+                        <td class="px-6 py-4 text-sm text-gray-700 dark:text-gray-200">{{ $village->kabupaten_desa }}</td>
+                        <td class="px-6 py-4 text-sm text-gray-500 dark:text-gray-300">{{ $village->alamat_kantor_desa }}</td>
                         <td class="px-6 py-4 text-center space-x-2">
                             {{-- Tombol Edit --}}
                             <button wire:click="edit({{ $village->id }})" title="Edit" class="text-green-500 hover:text-green-700 transition">

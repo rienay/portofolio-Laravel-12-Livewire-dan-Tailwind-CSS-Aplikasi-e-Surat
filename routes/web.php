@@ -20,7 +20,7 @@ Route::get('village-profile', Index::class)
     ->name('village-profile.index');
 
 Route::get('statement-letters', SuratKeteranganIndex::class)
-    ->middleware(['auth', 'verified' ])
+    ->middleware(['auth', 'verified'])
     ->name('statement-letters.index');
 
 Route::get('introduction-letters', SuratPengantarIndex::class)
@@ -29,6 +29,8 @@ Route::get('introduction-letters', SuratPengantarIndex::class)
 
 Route::get('/surat-keterangan/cetak/{uuid}', [CetakController::class, 'cetakKeterangan'])
     ->name('surat-keterangan.cetak');
+Route::get('/surat-pengantar/cetak/{uuid}', [CetakController::class, 'cetakPengantar'])
+    ->name('surat-pengantar.cetak');
 Route::get('/verifikasi-surat/{uuid}', [CetakController::class, 'verifikasi'])->name('verifikasi.surat');
 
 Route::middleware(['auth'])->group(function () {

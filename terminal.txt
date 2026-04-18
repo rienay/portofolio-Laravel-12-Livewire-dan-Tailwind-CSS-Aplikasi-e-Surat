@@ -62,8 +62,7 @@ extension=php_imagick //tambahkan ini
 extension=intl
 ;extension=imap
 ...
-
-Simpan perubahan
+Simpan perubahan (ctrl+s)
 
 Cek Imagick Via Terminal:
 C:\Users\Wiyono>php -m | find "imagick"

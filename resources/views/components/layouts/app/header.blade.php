@@ -25,6 +25,10 @@
                     {{ __('Profile Desa') }}
                 </flux:navbar.item>
             @endrole
+            <flux:navbar.item icon="notebook-text" :href="route('statement-letters.index')"
+                :current="request()->routeIs('statement-letters.index')" wire:navigate>
+                {{ __('Surat Keterangan') }}
+            </flux:navbar.item>
         </flux:navbar>
 
         <flux:spacer />

@@ -22,6 +22,9 @@
                         :current="request()->routeIs('village-profile.index')" wire:navigate>{{ __('Profile Desa') }}
                     </flux:navlist.item>
                 @endrole
+                <flux:navlist.item icon="notebook-text" :href="route('statement-letters.index')"
+                    :current="request()->routeIs('statement-letters.index')" wire:navigate>{{ __('Surat Keterangan') }}
+                </flux:navlist.item>
             </flux:navlist.group>
         </flux:navlist>
 
@@ -113,7 +116,8 @@
                 <flux:menu.separator />
 
                 <flux:menu.radio.group>
-                    <flux:menu.item :href="route('settings.profile')" icon="cog" wire:navigate>{{ __('Settings') }}
+                    <flux:menu.item :href="route('settings.profile')" icon="cog" wire:navigate>
+                        {{ __('Settings') }}
                     </flux:menu.item>
                 </flux:menu.radio.group>
 

@@ -196,3 +196,12 @@ COMPONENT CREATED  🤙
 
 CLASS: app/Livewire//Export/Index.php
 VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/export\index.blade.php
+
+---
+Membuat Komponen Users
+---
+> php artisan make:livewire Users/Index
+COMPONENT CREATED  🤙
+
+CLASS: app/Livewire//Users/Index.php
+VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/users\index.blade.php

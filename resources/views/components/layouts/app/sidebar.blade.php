@@ -25,8 +25,8 @@
                         :current="request()->routeIs('export.index')" wire:navigate>
                         {{ __('Export Data') }}
                     </flux:navlist.item>
-                    <flux:navlist.item icon="users" :href="route('users.index')" :current="request()->routeIs('users.index')"
-                        wire:navigate>
+                    <flux:navlist.item icon="users" :href="route('users.index')"
+                        :current="request()->routeIs('users.index')" wire:navigate>
                         {{ __('Users') }}
                     </flux:navlist.item>
                 @endrole
@@ -37,22 +37,14 @@
                     :current="request()->routeIs('introduction-letters.index')" wire:navigate>
                     {{ __('Surat Pengantar') }}
                 </flux:navlist.item>
+                <flux:navlist.item icon="settings" :href="route('settings.appearance')"
+                    :current="request()->routeIs('settings.appearance')" wire:navigate>
+                    {{ __('Tema Aplikasi') }}
+                </flux:navlist.item>
             </flux:navlist.group>
         </flux:navlist>
 
         <flux:spacer />
-
-        <flux:navlist variant="outline">
-            <flux:navlist.item icon="folder-git-2" href="https://github.com/laravel/livewire-starter-kit"
-                target="_blank">
-                {{ __('Repository') }}
-            </flux:navlist.item>
-
-            <flux:navlist.item icon="book-open-text" href="https://laravel.com/docs/starter-kits#livewire"
-                target="_blank">
-                {{ __('Documentation') }}
-            </flux:navlist.item>
-        </flux:navlist>
 
         <!-- Desktop User Menu -->
         <flux:dropdown class="hidden lg:block" position="bottom" align="start">

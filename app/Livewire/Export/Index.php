@@ -3,6 +3,7 @@
 namespace App\Livewire\Export;
 
 use App\Exports\LetterExport;
+use Livewire\Attributes\Title;
 use Livewire\Component;
 use Maatwebsite\Excel\Facades\Excel;
 
@@ -39,6 +40,7 @@ class Index extends Component
         );
     }
 
+    #[Title('Export Data Surat')]
     public function render()
     {
         return view('livewire.export.index');

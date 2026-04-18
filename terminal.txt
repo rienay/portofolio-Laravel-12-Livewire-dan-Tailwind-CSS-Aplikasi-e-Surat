@@ -119,3 +119,12 @@ Konfigurasi Rute Profile Desa
 > php artisan storage:link
 
    INFO  The [C:\laragon8\www\laravel12-e-surat\public\storage] link has been connected to [C:\laragon8\www\laravel12-e-surat\storage\app/public].
+
+---
+Membuat Komponen Surat Keterangan
+---
+> php artisan make:livewire SuratKeterangan/Index
+COMPONENT CREATED  🤙
+
+CLASS: app/Livewire//SuratKeterangan/Index.php
+VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/surat-keterangan\index.blade.php

@@ -18,4 +18,12 @@ class VillageProfile extends Model
         'nama_kepala_desa',
         'logo_desa',
     ];
+
+    /**
+     * Relasi One to Many ke Letter
+     */
+    public function letters()
+    {
+        return $this->hasMany(Letter::class);
+    }
 }

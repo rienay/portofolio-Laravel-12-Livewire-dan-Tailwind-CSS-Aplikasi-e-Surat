@@ -1,0 +1,90 @@
+---
+Instalasi Spatie Permission di Laravel
+---
+> composer require spatie/laravel-permission
+> php artisan vendor:publish --provider="Spatie\Permission\PermissionServiceProvider"
+INFO  Publishing assets.
+
+  Copying file [C:\Users\LENOVO\Pictures\LARAVEL\laravel_e-surat\vendor\spatie\laravel-permission\config\permission.php] to [C:\Users\LENOVO\Pictures\LARAVEL\laravel_e-surat\config\permission.php]  DONE
+  Copying file [C:\Users\LENOVO\Pictures\LARAVEL\laravel_e-surat\vendor\spatie\laravel-permission\database\migrations\create_permission_tables.php.stub] to [C:\Users\LENOVO\Pictures\LARAVEL\laravel_e-surat\database\migrations\2025_08_09_042411_create_permission_tables.php]  DONE
+
+> php artisan config:clear
+atau
+> php artisan optimize:clear
+Perintah pertama hanya membersihkan cache konfigurasi, sedangkan yang kedua membersihkan semua cache (config, route, view, dll).
+> php artisan migrate
+
+---
+Instalasi Laravel DomPDF
+---
+> composer require barryvdh/laravel-dompdf
+
+---
+Instalasi Maatwebsite Excel
+---
+> composer require maatwebsite/excel
+
+---
+Cara Install Imagick di Windows
+---
+> php -v
+PHP 8.3.30 (cli) (built: Jan 13 2026 22:50:40) (ZTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.30, Copyright (c) Zend Technologies
+
+kunjungi url: https://mlocati.github.io/articles/php-windows-imagick.html
+Silakan disesuaikan dengan php version dan arsitektur bit PC/Laptop masing-masing. disini saya menggunakan:
+8.3	Yes	x64	php_imagick-3.7.0-8.3-ts-vs16-x64.zip
+
+extract file:
+C:\imagick_new\
+    php_imagick.dll
+    CORE_RL_blahblah.dll
+    IM_MOD_RL_png_.dll
+    ... (file lainnya)
+Agar file .dll tersebut bisa dikenali sistem, kita perlu menambahkannya ke Path Environment Variable.
+
+Salin (Copy) file php_imagick.dll, lalu paste ke dalam folder ext milik PHP pada Laragon. contoh:
+C:\laragon8\bin\php\php-8.3.30-Win32-vs16-x64\ext
+
+Langkah terakhir dalam proses instalasi Imagick adalah mengaktifkan ekstensi php_imagick.dll di dalam file konfigurasi PHP, yaitu php.ini.
+Membuka File php.ini:
+C:\laragon8\bin\php\php-8.3.30-Win32-vs16-x64\php.ini
+Di baris kosong bagian daftar ekstensi, tambahkan:
+...
+;extension=gmp
+extension=php_imagick //tambahkan ini
+extension=intl
+;extension=imap
+...
+
+Simpan perubahan
+
+Cek Imagick Via Terminal:
+C:\Users\Wiyono>php -m | find "imagick"
+imagick
+
+---
+Membuat Model dan Migrasi VillageProfile
+---
+> php artisan make:model VillageProfile -m
+> php artisan migrate
+
+---
+Membuat Model dan Migrasi Letter
+---
+> php artisan make:model Letter -m
+> php artisan migrate
+
+---
+Membuat Seeder untuk Role dan User
+---
+> php artisan make:seeder RoleAndUserSeeder
+> php artisan db:seed
+
+---
+Membuat Komponen Profile Desa
+---
+> php artisan make:livewire VillageProfile/Index
+  INFO  Livewire component [C:\laragon8\www\laravel-e-surat\resources\views/components/village-profile/⚡index.
+

@@ -25,6 +25,11 @@ Instalasi Maatwebsite Excel
 > composer require maatwebsite/excel
 
 ---
+Instalasi Simple QrCode
+---
+> composer require simplesoftwareio/simple-qrcode
+
+---
 Cara Install Imagick di Windows
 ---
 > php -v

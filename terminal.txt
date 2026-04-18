@@ -103,3 +103,12 @@ COMPONENT CREATED  🤙
 
 CLASS: app/Livewire//VillageProfile/Create.php
 VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/village-profile\create.blade.php
+
+---
+Membuat Komponen Edit Profile Desa
+---
+> php artisan make:livewire VillageProfile/Edit
+COMPONENT CREATED  🤙
+
+CLASS: app/Livewire//VillageProfile/Edit.php
+VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/village-profile\edit.blade.php

@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\CetakController;
+use App\Livewire\Export\Index as ExportIndex;
 use App\Livewire\Settings\Appearance;
 use App\Livewire\Settings\Password;
 use App\Livewire\Settings\Profile;
@@ -32,6 +33,10 @@ Route::get('/surat-keterangan/cetak/{uuid}', [CetakController::class, 'cetakKete
 Route::get('/surat-pengantar/cetak/{uuid}', [CetakController::class, 'cetakPengantar'])
     ->name('surat-pengantar.cetak');
 Route::get('/verifikasi-surat/{uuid}', [CetakController::class, 'verifikasi'])->name('verifikasi.surat');
+
+Route::get('export', ExportIndex::class)
+    ->middleware(['auth', 'verified', 'role:admin'])
+    ->name('export.index');
 
 Route::middleware(['auth'])->group(function () {
     Route::redirect('settings', 'settings/profile');

@@ -187,3 +187,12 @@ Membuat Export
 > php artisan make:export LetterExport --model=Letter
 
    INFO  Export [C:\laragon8\www\laravel12-e-surat\app\Exports\LetterExport.php] created successfully.
+
+---
+Membuat Komponen Export
+---
+> php artisan make:livewire Export/Index
+COMPONENT CREATED  🤙
+
+CLASS: app/Livewire//Export/Index.php
+VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/export\index.blade.php

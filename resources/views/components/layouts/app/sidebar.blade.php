@@ -25,6 +25,10 @@
                         :current="request()->routeIs('export.index')" wire:navigate>
                         {{ __('Export Data') }}
                     </flux:navlist.item>
+                    <flux:navlist.item icon="users" :href="route('users.index')" :current="request()->routeIs('users.index')"
+                        wire:navigate>
+                        {{ __('Users') }}
+                    </flux:navlist.item>
                 @endrole
                 <flux:navlist.item icon="notebook-text" :href="route('statement-letters.index')"
                     :current="request()->routeIs('statement-letters.index')" wire:navigate>{{ __('Surat Keterangan') }}

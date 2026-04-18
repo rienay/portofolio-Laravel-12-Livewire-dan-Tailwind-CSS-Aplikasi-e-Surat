@@ -162,3 +162,12 @@ COMPONENT CREATED  🤙
 
 CLASS: app/Livewire//SuratPengantar/Index.php
 VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/surat-pengantar\index.blade.php
+
+---
+Membuat Komponen Create Surat Pengantar
+---
+> php artisan make:livewire SuratPengantar/Create
+COMPONENT CREATED  🤙
+
+CLASS: app/Livewire//SuratPengantar/Create.php
+VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/surat-pengantar\create.blade.php

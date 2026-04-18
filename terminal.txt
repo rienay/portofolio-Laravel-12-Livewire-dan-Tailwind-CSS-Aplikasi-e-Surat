@@ -180,3 +180,10 @@ COMPONENT CREATED  🤙
 
 CLASS: app/Livewire//SuratPengantar/Edit.php
 VIEW:  C:\laragon8\www\laravel12-e-surat\resources\views/livewire/surat-pengantar\edit.blade.php
+
+---
+Membuat Export
+---
+> php artisan make:export LetterExport --model=Letter
+
+   INFO  Export [C:\laragon8\www\laravel12-e-surat\app\Exports\LetterExport.php] created successfully.
